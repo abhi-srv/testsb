@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "variant": "public",
+  "privacy": "plain-paths",
+  "engineVersion": "v5",
+  "scoredFrom": null,
+  "repo": {
+    "name": "abhi-srv/testsb",
+    "commit": null
+  },
+  "counts": {
+    "files": 4628,
+    "edges": 1084,
+    "clusters": 9,
+    "masters": 26
+  },
+  "graphFingerprint": "8a5583479440c222",
+  "fileHashes": {
+    "structure.ndjson": "8a5583479440c222958909db15accd3367b6e6ac302826d7aa43a04d85d70dff",
+    "AGENTS.block.md": "acc8ff8999b33c16ea8ad05753e1b863b73c1d8931873b575cd67208665a8e9b"
+  },
+  "benchmark": {
+    "standard": "context-trust-level",
+    "url": "https://contextbenchmark.com",
+    "note": "CTL is measured, never hardcoded; see the published run."
+  },
+  "ownership": {
+    "owner": "repo",
+    "license": "inherits-repo",
+    "generator": "spiderbrain"
+  },
+  "attribution": null
+}
